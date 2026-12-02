@@ -42,7 +42,7 @@ export default function PageHero({
             src={imageSrc}
             alt={imageAlt}
             fill
-            priority
+            preload
             sizes="(max-width: 760px) 100vw, 48vw"
             style={{ objectPosition: imagePosition }}
           />

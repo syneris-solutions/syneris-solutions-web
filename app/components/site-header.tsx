@@ -114,7 +114,7 @@ export default function SiteHeader() {
             width={isScrolled ? 2105 : 2123}
             height={isScrolled ? 489 : 502}
             sizes="150px"
-            priority
+            preload
           />
         </Link>
 

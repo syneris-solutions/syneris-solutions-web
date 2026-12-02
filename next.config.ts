@@ -1,9 +1,20 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  images: {
-    unoptimized: process.env.NODE_ENV === "development",
+  async headers() {
+    const assetCacheControl =
+      "public, max-age=14400, stale-while-revalidate=86400";
+
+    return [
+      {
+        source: "/images/:path*",
+        headers: [{ key: "Cache-Control", value: assetCacheControl }],
+      },
+      {
+        source: "/fonts/:path*",
+        headers: [{ key: "Cache-Control", value: assetCacheControl }],
+      },
+    ];
   },
   experimental: {
     agentFeedback: true,

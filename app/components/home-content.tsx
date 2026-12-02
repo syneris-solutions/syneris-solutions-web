@@ -111,7 +111,7 @@ export default function HomeContent() {
                 src="/images/homeHero.jpg"
                 alt="A digital business dashboard showing analytics and operational metrics"
                 fill
-                priority
+                preload
                 sizes="(max-width: 800px) 100vw, 50vw"
               />
             </div>
