@@ -108,7 +108,7 @@ export default function HomeContent() {
           <div className="home-hero-image">
             <div className="hero-image-frame">
               <Image
-                src="/images/homeHero.png"
+                src="/images/homeHero.jpg"
                 alt="A digital business dashboard showing analytics and operational metrics"
                 fill
                 priority
