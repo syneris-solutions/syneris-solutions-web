@@ -14,6 +14,10 @@ const nextConfig: NextConfig = {
         source: "/fonts/:path*",
         headers: [{ key: "Cache-Control", value: assetCacheControl }],
       },
+      {
+        source: "/shareicon.png",
+        headers: [{ key: "Cache-Control", value: assetCacheControl }],
+      },
     ];
   },
   experimental: {

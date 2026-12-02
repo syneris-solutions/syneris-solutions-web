@@ -23,6 +23,7 @@ SMTP_PORT=465
 SMTP_USER=
 SMTP_PSWD=
 CONTACT_EMAIL=
+SITE_URL=
 ```
 
 Never commit `.env.local` or expose SMTP credentials to browser code. Use a rotated mailbox password and configure the same variables in your deployment environment. `CONTACT_EMAIL` is the inbox for submitted enquiries; if omitted, the SMTP user is used.
@@ -43,8 +44,11 @@ This is a standard Next.js App Router project and can be imported directly into 
 | `SMTP_USER` | Yes, for email forms | SMTP mailbox username. |
 | `SMTP_PSWD` | Yes, for email forms | SMTP password or app password. |
 | `CONTACT_EMAIL` | No | Destination inbox; defaults to `SMTP_USER` when omitted. |
+| `SITE_URL` | No | Canonical site origin, e.g. `https://www.example.com`; used to make social preview image URLs absolute. Vercel's deployment URL is used when this is unset. |
 
 These are server-only variables; do not prefix them with `NEXT_PUBLIC_`. After adding or changing them in Vercel, redeploy so the deployment receives the updated values. The site pages can render without these values, but form submissions will return an unavailable error until the SMTP settings are valid.
+
+The root metadata sets the browser title and description, shares `/shareicon.png` for Open Graph and Twitter cards, and uses `app/favicon.ico` for the favicon. If you connect a custom domain, set `SITE_URL` to that full HTTPS origin in Vercel's Production environment and redeploy. Preview deployments use their Vercel deployment URL for share-image metadata.
 
 Each App Router page has its own URL, so direct visits and browser refreshes such as `/about-us`, `/booking`, or `/contact-us` work on Vercel without rewrite rules. The legacy `/about` and `/contact` paths redirect to their canonical pages. No custom `vercel.json` is needed.
 

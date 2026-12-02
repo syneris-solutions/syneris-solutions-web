@@ -68,7 +68,7 @@ export default function HomeContent() {
           loop
           muted
           playsInline
-          preload="metadata"
+          preload="auto"
           aria-hidden="true"
           tabIndex={-1}
         >
