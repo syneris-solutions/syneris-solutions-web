@@ -84,9 +84,9 @@ export default function HomeContent() {
               Technology that makes business <em>work better.</em>
             </h1>
             <p>
-              From SAP ERP to tailored software, we help ambitious businesses
-              connect their systems, simplify operations, and move forward with
-              confidence.
+              We deliver innovative digital solutions, ERP implementations, and
+              tailored software that help ambitious businesses integrate
+              systems, streamline operations and achieve sustainable growth
             </p>
             <div className="hero-actions">
               <Link className="button button-accent" href="/booking">
@@ -115,15 +115,12 @@ export default function HomeContent() {
                 sizes="(max-width: 800px) 100vw, 50vw"
               />
             </div>
-            <span className="hero-image-orbit" aria-hidden="true" />
           </div>
-        </div>
-        <div className="hero-bottom-line">
-          <span>ERP & business systems</span>
-          <i />
-          <span>Technology consulting</span>
-          <i />
-          <span>Software integration</span>
+          <ul className="hero-bottom-line" aria-label="Our core services">
+            <li>IT strategy &amp; process improvement</li>
+            <li>ERP implementation &amp; support</li>
+            <li>Custom software &amp; integration</li>
+          </ul>
         </div>
       </section>
 
