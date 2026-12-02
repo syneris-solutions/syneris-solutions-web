@@ -108,21 +108,12 @@ export default function HomeContent() {
           <div className="home-hero-image">
             <div className="hero-image-frame">
               <Image
-                src="/images/homeHero.jpg"
-                alt="A business professional interacting with digital business analytics"
+                src="/images/homeHero.png"
+                alt="A digital business dashboard showing analytics and operational metrics"
                 fill
                 priority
-                sizes="(max-width: 800px) 100vw, 48vw"
+                sizes="(max-width: 800px) 100vw, 50vw"
               />
-            </div>
-            <div className="hero-float-card">
-              <span className="float-icon">
-                <Icon name="sparkle" size={19} />
-              </span>
-              <span>
-                <strong>Smart solutions for a digital future</strong>
-                <small>Expert IT consulting for business growth</small>
-              </span>
             </div>
             <span className="hero-image-orbit" aria-hidden="true" />
           </div>
